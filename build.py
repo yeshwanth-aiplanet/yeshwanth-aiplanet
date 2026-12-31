@@ -34,7 +34,7 @@ INFO = [
     ("Frontend", "React, Tailwind"), ("Data", "Postgres, Redis"),
 ]
 PALETTE = ["#2e3440", "#bf616a", "#a3be8c", "#ebcb8b", "#1793d1", "#b48ead", "#88c0d0", "#e5e9f0"]
-LEVELS = ["#1b232c", "#0d4360", "#11668f", "#1793d1", "#7fd0f5"]
+LEVELS = ["#1b2129", "#0e4429", "#006d32", "#26a641", "#39d353"]
 
 
 def contributions():
